@@ -1700,6 +1700,10 @@ spec:
                             x-kubernetes-list-type: atomic
                         type: object
                     type: object
+                  priorityClassName:
+                    description: PriorityClassName is the name of an existing PriorityClass
+                      to set on the Pods.
+                    type: string
                   tolerations:
                     items:
                       description: |-

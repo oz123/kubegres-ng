@@ -43,6 +43,8 @@ type KubegresFailover struct {
 type KubegresScheduler struct {
 	Affinity    *v1.Affinity    `json:"affinity,omitempty"`
 	Tolerations []v1.Toleration `json:"tolerations,omitempty"`
+	// PriorityClassName is the name of an existing PriorityClass to set on the Pods.
+	PriorityClassName string `json:"priorityClassName,omitempty"`
 }
 
 type VolumeClaimTemplate struct {
